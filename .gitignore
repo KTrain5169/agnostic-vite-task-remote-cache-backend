@@ -1,0 +1,10 @@
+node_modules
+dist
+.data
+.output
+.env
+.env.local
+!.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+.void-wrangler.jsonc

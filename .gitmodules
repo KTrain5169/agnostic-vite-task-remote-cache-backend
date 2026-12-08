@@ -1,0 +1,3 @@
+[submodule "reference-impl"]
+	path = reference-impl
+	url = https://github.com/voidzero-dev/vite-plus-remote-cache-cloudflare.git
